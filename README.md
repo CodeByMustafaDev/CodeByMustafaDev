@@ -7,10 +7,14 @@ I'm passionate about building applications, exploring new technologies, and cont
 
 ## Technologies & Tools
 
+**Android Development**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,idea,vscode,spring,firebase" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,idea,firebase,gradle" />
 </p>
 
+**Other Technologies & Future Learning**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,mysql,postgres,gcp,docker,kubernetes,python,ai" />
+  <img src="https://skillicons.dev/icons?i=spring,mysql,postgres,gcp,docker,kubernetes,python,git,github,vscode,figma" />
 </p>
+
+**Future Interests:** AI Integration, Backend Development, Cloud Computing.
