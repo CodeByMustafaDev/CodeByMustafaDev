@@ -8,17 +8,9 @@ I'm passionate about building applications, exploring new technologies, and cont
 ## Technologies & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,idea,vscode,spring,firebase" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,firebase,mysql,figma" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,postgres,gradle,docker,kubernetes,gcp" />
-</p>
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ai" />
+  <img src="https://skillicons.dev/icons?i=git,github,mysql,postgres,gcp,docker,kubernetes,python,ai" />
 </p>
