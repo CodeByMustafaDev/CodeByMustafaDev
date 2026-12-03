@@ -12,9 +12,13 @@ I'm passionate about building applications, exploring new technologies, and cont
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,firebase,mysql,figma,gcp" />
+  <img src="https://skillicons.dev/icons?i=git,github,firebase,mysql,figma" />
 </p>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ai" />
+  <img src="https://skillicons.dev/icons?i=spring,postgres,gradle,docker,kubernetes,gcp" />
+</p>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,ai" />
 </p>
